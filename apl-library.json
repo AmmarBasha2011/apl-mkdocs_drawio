@@ -1,0 +1,20 @@
+{
+  "name": "mkdocs_drawio",
+  "package": "mkdocs-drawio",
+  "version": "1.0.0",
+  "title": "مكتبة mkdocs_drawio للغة APL",
+  "description": "مكتبة mkdocs_drawio للغة APL. كلمات عربية للغة APL تلف حزمة mkdocs_drawio.",
+  "entry": "mkdocs_drawio_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mkdocs-drawio"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mkdocs_drawio"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mkdocs_drawio"
+}
